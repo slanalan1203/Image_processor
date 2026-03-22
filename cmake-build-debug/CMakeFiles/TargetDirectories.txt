@@ -1,0 +1,4 @@
+/Users/slanalan/image_processor/cmake-build-debug/CMakeFiles/image_processor.dir
+/Users/slanalan/image_processor/cmake-build-debug/CMakeFiles/Wrong_Filter.dir
+/Users/slanalan/image_processor/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/slanalan/image_processor/cmake-build-debug/CMakeFiles/rebuild_cache.dir

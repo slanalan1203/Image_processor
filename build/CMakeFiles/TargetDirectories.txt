@@ -1,0 +1,3 @@
+/Users/slanalan/Documents/image_processor/build/CMakeFiles/image_processor.dir
+/Users/slanalan/Documents/image_processor/build/CMakeFiles/edit_cache.dir
+/Users/slanalan/Documents/image_processor/build/CMakeFiles/rebuild_cache.dir

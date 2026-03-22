@@ -1,0 +1,22 @@
+Start testing: Mar 22 17:19 MSK
+----------------------------------------------------------
+1/1 Testing: image_processor_tests
+1/1 Test: image_processor_tests
+Command: "/Users/slanalan/Documents/image_processor/build-tests/image_processor_tests"
+Directory: /Users/slanalan/Documents/image_processor/build-tests
+"image_processor_tests" start time: Mar 22 17:19 MSK
+Output:
+----------------------------------------------------------
+Randomness seeded to: 4044845786
+===============================================================================
+All tests passed (25165829 assertions in 8 test cases)
+
+<end of output>
+Test time =   3.45 sec
+----------------------------------------------------------
+Test Passed.
+"image_processor_tests" end time: Mar 22 17:19 MSK
+"image_processor_tests" time elapsed: 00:00:03
+----------------------------------------------------------
+
+End testing: Mar 22 17:19 MSK

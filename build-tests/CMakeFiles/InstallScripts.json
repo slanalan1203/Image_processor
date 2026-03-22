@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/slanalan/Documents/image_processor/build-tests/cmake_install.cmake",
+		"/Users/slanalan/Documents/image_processor/build-tests/_deps/catch2-build/cmake_install.cmake",
+		"/Users/slanalan/Documents/image_processor/build-tests/_deps/catch2-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,5 @@
+#include "Image/Image.h"
+#include "Filters/Filters.h"
+#include "Color/Color.h"
+#include "FilterStorage/FilterStorage.h"
+#include "Libraries/CommonLibraries.h"
